@@ -1,2 +1,2 @@
 # Welcome to the one_arduino_library wiki!
-<img src= https://raw.githubusercontent.com/deltarobotone/images/master/logos/logo_one_arduino_library.bmp width="48"/>
+<img src= https://raw.githubusercontent.com/deltarobotone/images/master/logos/logo_one_arduino_library.bmp width="200"/>
