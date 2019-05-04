@@ -15,6 +15,7 @@ If you want to learn something about the workingspace of the robot you can use t
 | ------------------------------- | ------------------------------- | ------------------------------- |
 | --------------------------- | ------------------------------- | -------------------- |
 | **Class**                   | **Function/Object**             | **Example**          |
+| ------------------------------- | ------------------------------- | ------------------------------- |
 | **DeltaRobotOne**           |DeltaRobotOne                    |[Hello World](https://github.com/deltarobotone/one_system_library/wiki/Hello-World)|
 |                             |setup                            |[Hello World](https://github.com/deltarobotone/one_system_library/wiki/Hello-World)|
 |                             |setID                            |ToDo|
