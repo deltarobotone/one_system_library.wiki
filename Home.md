@@ -10,7 +10,7 @@
 |                             |getID                            |TODO                  |
 |                             |functions                        |[Functions example](https://github.com/deltarobotone/one_system_library/wiki/Functions-example)|
 |                             |move                             |[Move basic example](https://github.com/deltarobotone/one_system_library/wiki/Move-basic-example)<br>[Speed control example](https://github.com/deltarobotone/one_system_library/wiki/Speed-control-example)<br>[Kinematics example](https://github.com/deltarobotone/one_system_library/wiki/Kinematics-example)|
-|                             |light                            |[Light basic example](https://github.com/deltarobotone/one_system_library/wiki/Light-basic-example)[Light blink example](https://github.com/deltarobotone/one_system_library/wiki/Light-blink-example)[Light fade example](https://github.com/deltarobotone/one_system_library/wiki/Light-fade-example)|
+|                             |light                            |[Light basic example](https://github.com/deltarobotone/one_system_library/wiki/Light-basic-example)<br>[Light blink example](https://github.com/deltarobotone/one_system_library/wiki/Light-blink-example)<br>[Light fade example](https://github.com/deltarobotone/one_system_library/wiki/Light-fade-example)|
 |                             |display                          |[Display example](https://github.com/deltarobotone/one_system_library/wiki/Display-example)|
 |                             |button                           |[Button example](https://github.com/deltarobotone/one_system_library/wiki/Button-example)|
 |                             |encoder                          |[Encoder example](https://github.com/deltarobotone/one_system_library/wiki/Encoder-example)|
@@ -93,27 +93,27 @@
 
 ## Constants
 
-| **Namespace**               | **Constant**                    | **Example**          |
+| **Namespace**               | **Constant**                    | **API Class**        |
 | --------------------------- | ------------------------------- |:--------------------:|
-|**DeltaRobot**               |home                             |                      |
-|**Colour**                   |red                              |                      |
-|                             |green                            |                      |
-|                             |blue                             |                      |
-|                             |yellow                           |                      |
-|                             |magenta                          |                      |
-|                             |cyan                             |                      |
-|                             |white                            |                      |
-|**Intensity**                |off                              |                      |
-|                             |min                              |                      |
-|                             |half                             |                      |
-|                             |max                              |                      |
-|**Speed**                    |slow                             |                      |
-|                             |half                             |                      |
-|                             |fast                             |                      |
-|                             |full                             |                      |
-|**Signs**                    |arrowLeft                        |                      |
-|                             |arrowRight                       |                      |
-|                             |full                             |                      |
+|**DeltaRobot**               |home                             |Move                  |
+|**Colour**                   |red                              |Light                 |
+|                             |green                            |Light                 |
+|                             |blue                             |Light                 |
+|                             |yellow                           |Light                 |
+|                             |magenta                          |Light                 |
+|                             |cyan                             |Light                 |
+|                             |white                            |Light                 |
+|**Intensity**                |off                              |Light                 |
+|                             |min                              |Light                 |
+|                             |half                             |Light                 |
+|                             |max                              |Light                 |
+|**Speed**                    |slow                             |Move                  |
+|                             |half                             |Move                  |
+|                             |fast                             |Move                  |
+|                             |full                             |Move                  |
+|**Signs**                    |arrowLeft                        |Display               |
+|                             |arrowRight                       |Display               |
+|                             |full                             |Display               |
 |**Pins**                     |servoA                           |-                     |
 |                             |servoB                           |-                     |
 |                             |servoC                           |-                     |
