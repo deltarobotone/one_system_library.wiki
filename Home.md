@@ -1,7 +1,7 @@
 # Welcome to the one arduino library wiki!
 
 | **Class**                   | **Function**                    | **Example**          |
-| --------------------------- | ------------------------------- | -------------------- |
+| --------------------------- | ------------------------------- |:--------------------:|
 | Button                      |push                             |[Button example](https://github.com/deltarobotone/one_system_library/wiki/Button-example)|
 |                             |release                          |[Button example](https://github.com/deltarobotone/one_system_library/wiki/Button-example)|
 |                             |clicked                          |[Button example](https://github.com/deltarobotone/one_system_library/wiki/Button-example)|
