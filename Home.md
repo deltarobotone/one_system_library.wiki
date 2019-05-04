@@ -17,10 +17,10 @@
 |                             |getLimitMin                      |TODO                 |
 |                             |getLimitMax                      |TODO                 |
 |                             |reset                            |[Encoder example](https://github.com/deltarobotone/one_system_library/wiki/Encoder-example)|
-|ExternalMotor                |start                            |[Externalmotor example](https://github.com/deltarobotone/one_system_library/wiki/External-motor-example)|
-|                             |stop                             |[Externalmotor example](https://github.com/deltarobotone/one_system_library/wiki/External-motor-example)|
+|ExternalMotor                |start                            |[External motor example](https://github.com/deltarobotone/one_system_library/wiki/External-motor-example)|
+|                             |stop                             |[External motor example](https://github.com/deltarobotone/one_system_library/wiki/External-motor-example)|
 |                             |getSpeed                         |TODO                 |
-|                             |setSpeed                         |[Externalmotor example](https://github.com/deltarobotone/one_system_library/wiki/External-motor-example)|
+|                             |setSpeed                         |[External motor example](https://github.com/deltarobotone/one_system_library/wiki/External-motor-example)|
 |                             |getStatus                        |TODO                 |
 |                             |control                          |TODO                 |
 |Functions                    |waitFor                          |[Functions example](https://github.com/deltarobotone/one_system_library/wiki/Functions-example)|
