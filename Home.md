@@ -32,7 +32,7 @@ If you want to learn something about the workingspace of the robot you can use t
 |                             |menu                             |[Menu example](https://github.com/deltarobotone/one_system_library/wiki/Menu-example)|
 |                             |livemode                         |ToDo|
 |                             |servosetup                       |ToDo|
-| --------------------------- | ------------------------------- | -------------------- |
+| ------------------------------- | ------------------------------- | ------------------------------- |
 
 ## API-Functions
 
