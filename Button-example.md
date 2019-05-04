@@ -1,4 +1,4 @@
-``
+```c
 #include "DeltaRobotOne.h"
 
 //Create the DeltaRobotOne-Object
@@ -85,4 +85,4 @@ void loop()
     robot.light.off();
   }
 }
-``
+```
