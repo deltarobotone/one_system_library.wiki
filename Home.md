@@ -1,6 +1,6 @@
 # Welcome to the one arduino library wiki!
 
-If you start the robot at the first time we recommended to use the [full system demo](https://github.com/deltarobotone/one_system_library/wiki/Full-system-demo) to check out how Delta-Robot One works.
+If you start the robot at the first time use the [full system demo](https://github.com/deltarobotone/one_system_library/wiki/Full-system-demo) to check out how Delta-Robot One works.
 
 The second step is to write your own applications for this robot using the system library.
 Do some examples first to learn how to use the library functions works!
