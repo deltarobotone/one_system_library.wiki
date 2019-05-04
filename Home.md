@@ -1,8 +1,17 @@
 # Welcome to the one arduino library wiki!
 
+If you start the robot at the first time we recommended to use the full system demo to check out how Delta-Robot One works.
+
+The second step is to write your own applications for this robot using the system library.
+Do some examples first to learn how to use the library functions works!
+
+We recommended the [Move basic example](https://github.com/deltarobotone/one_system_library/wiki/Move-basic-example)| to do your own first moves with the robot.
+
+If you want to learn something about the workingspace of the robot you can use the [Workingspace](https://github.com/deltarobotone/one_system_library/wiki/Workingspace) demo to move around the working area of the robot.
+
 ## API-Class
 
-| **Class**                   | **Function**                    | **Example**          |
+| **Class**                   | **Function/Object**             | **Example**          |
 | --------------------------- | ------------------------------- | -------------------- |
 | **DeltaRobotOne**           |DeltaRobotOne                    |[Hello World](https://github.com/deltarobotone/one_system_library/wiki/Hello-World)|
 |                             |setup                            |[Hello World](https://github.com/deltarobotone/one_system_library/wiki/Hello-World)|
@@ -138,8 +147,3 @@
 |                             |buttonEncoder                    |-                     |
 |                             |encoderA                         |-                     |
 |                             |encoderB                         |-                     |
-
-
-
-
-
