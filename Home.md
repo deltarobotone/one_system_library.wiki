@@ -3,11 +3,11 @@
 ## API-Class
 
 | **Class**                   | **Object/Function**             | **Example**          |
-| --------------------------- | ------------------------------- |:--------------------:|
+| --------------------------- | ------------------------------- | -------------------- |
 | **DeltaRobotOne**           |DeltaRobotOne                    |[Hello World](https://github.com/deltarobotone/one_system_library/wiki/Hello-World)|
 |                             |setup                            |[Hello World](https://github.com/deltarobotone/one_system_library/wiki/Hello-World)|
-|                             |setID                            |TODO                  |
-|                             |getID                            |TODO                  |
+|                             |setID                            |ToDo|
+|                             |getID                            |ToDo|
 |                             |functions                        |[Functions example](https://github.com/deltarobotone/one_system_library/wiki/Functions-example)|
 |                             |move                             |[Move basic example](https://github.com/deltarobotone/one_system_library/wiki/Move-basic-example)<br>[Speed control example](https://github.com/deltarobotone/one_system_library/wiki/Speed-control-example)<br>[Kinematics example](https://github.com/deltarobotone/one_system_library/wiki/Kinematics-example)|
 |                             |light                            |[Light basic example](https://github.com/deltarobotone/one_system_library/wiki/Light-basic-example)<br>[Light blink example](https://github.com/deltarobotone/one_system_library/wiki/Light-blink-example)<br>[Light fade example](https://github.com/deltarobotone/one_system_library/wiki/Light-fade-example)|
@@ -19,35 +19,35 @@
 |                             |remote                           |[Remote example](https://github.com/deltarobotone/one_system_library/wiki/Remote-example)|
 |                             |screen                           |[Screen example](https://github.com/deltarobotone/one_system_library/wiki/Screen-example)|
 |                             |menu                             |[Menu example](https://github.com/deltarobotone/one_system_library/wiki/Menu-example)|
-|                             |livemode                         |TODO                  |
-|                             |servosetup                       |TODO                  |
+|                             |livemode                         |ToDo|
+|                             |servosetup                       |ToDo|
 
 
 ## API-Functions
 
 | **Class**                   | **Function**                    | **Example**          |
-| --------------------------- | ------------------------------- |:--------------------:|
+| --------------------------- | ------------------------------- | -------------------- |
 | **Button**                  |push                             |[Button example](https://github.com/deltarobotone/one_system_library/wiki/Button-example)|
 |                             |release                          |[Button example](https://github.com/deltarobotone/one_system_library/wiki/Button-example)|
 |                             |clicked                          |[Button example](https://github.com/deltarobotone/one_system_library/wiki/Button-example)|
 |**Display**                 |printLine1                       |[Display example](https://github.com/deltarobotone/one_system_library/wiki/Display-example)|
 |                             |printLine2                       |[Display example](https://github.com/deltarobotone/one_system_library/wiki/Display-example)|
 |                             |printText                        |[Display example](https://github.com/deltarobotone/one_system_library/wiki/Display-example)|
-|                             |printSign                        |TODO                 |
-|**Encoder**                  |setup                            |TODO                 |
+|                             |printSign                        |ToDo|
+|**Encoder**                  |setup                            |ToDo|
 |                             |getValue                         |[Encoder example](https://github.com/deltarobotone/one_system_library/wiki/Encoder-example)|
-|                             |setValue                         |TODO                 |
+|                             |setValue                         |ToDo|
 |                             |setLimitMin                      |[Encoder example](https://github.com/deltarobotone/one_system_library/wiki/Encoder-example)|
 |                             |setLimitMax                      |[Encoder example](https://github.com/deltarobotone/one_system_library/wiki/Encoder-example)|
-|                             |getLimitMin                      |TODO                 |
-|                             |getLimitMax                      |TODO                 |
+|                             |getLimitMin                      |ToDo|
+|                             |getLimitMax                      |ToDo|
 |                             |reset                            |[Encoder example](https://github.com/deltarobotone/one_system_library/wiki/Encoder-example)|
 |**ExternalMotor**            |start                            |[External motor example](https://github.com/deltarobotone/one_system_library/wiki/External-motor-example)|
 |                             |stop                             |[External motor example](https://github.com/deltarobotone/one_system_library/wiki/External-motor-example)|
-|                             |getSpeed                         |TODO                 |
+|                             |getSpeed                         |ToDo|
 |                             |setSpeed                         |[External motor example](https://github.com/deltarobotone/one_system_library/wiki/External-motor-example)|
-|                             |getStatus                        |TODO                 |
-|                             |control                          |TODO                 |
+|                             |getStatus                        |ToDo|
+|                             |control                          |ToDo|
 |**Functions**                |waitFor                          |[Functions example](https://github.com/deltarobotone/one_system_library/wiki/Functions-example)|
 |                             |pulse                            |[Encoder example](https://github.com/deltarobotone/one_system_library/wiki/Encoder-example)|
 |Gripper                      |open                             |[Gripper example](https://github.com/deltarobotone/one_system_library/wiki/Gripper-example)|
@@ -66,21 +66,21 @@
 |                             |fadeSlow                         |[Light fade example](https://github.com/deltarobotone/one_system_library/wiki/Light-fade-example)|
 |                             |fadeReset                        |[Light fade example](https://github.com/deltarobotone/one_system_library/wiki/Light-fade-example)|
 |                             |heartbeat                        |[Light fade example](https://github.com/deltarobotone/one_system_library/wiki/Light-fade-example)|
-|**LiveMode**                 |start                            |TODO                 |
+|**LiveMode**                 |start                            |ToDo|
 |**Menu**                     |setItem                          |[Menu example](https://github.com/deltarobotone/one_system_library/wiki/Menu-example)|
 |                             |start                            |[Menu example](https://github.com/deltarobotone/one_system_library/wiki/Menu-example)|
-|**Move**                     |setup                            |TODO                 |
-|                             |setupPosition                    |TODO                 |
+|**Move**                     |setup                            |ToDo|
+|                             |setupPosition                    |ToDo|
 |                             |ptp                              |[Move basic example](https://github.com/deltarobotone/one_system_library/wiki/Move-basic-example)<br>[Speed control example](https://github.com/deltarobotone/one_system_library/wiki/Speed-control-example)|
-|                             |getPosition                      |TODO                 |
-|                             |getAngles                        |TODO                 |
+|                             |getPosition                      |ToDo|
+|                             |getAngles                        |ToDo|
 |                             |setKinematics                    |[Kinematics example](https://github.com/deltarobotone/one_system_library/wiki/Kinematics-example)|
 |                             |setWorkingSpace                  |[Kinematics example](https://github.com/deltarobotone/one_system_library/wiki/Kinematics-example)|
 |**Power**                    |bluetoothOn                      |[Remote example](https://github.com/deltarobotone/one_system_library/wiki/Remote-example)|
 |                             |bluetoothOff                     |[Remote example](https://github.com/deltarobotone/one_system_library/wiki/Remote-example)|
 |                             |mainOn                           |[Hello World](https://github.com/deltarobotone/one_system_library/wiki/Hello-World)|
-|                             |mainOff                          |TODO                 |
-|**Remote**                   |setID                            |TODO                 |
+|                             |mainOff                          |ToDo|
+|**Remote**                   |setID                            |ToDo|
 |                             |control                          |[Remote example](https://github.com/deltarobotone/one_system_library/wiki/Remote-example)|
 |**Screen**                   |info                             |[Screen example](https://github.com/deltarobotone/one_system_library/wiki/Screen-example)|
 |                             |progress                         |[Screen example](https://github.com/deltarobotone/one_system_library/wiki/Screen-example)|
@@ -89,7 +89,7 @@
 |                             |signals                          |[Screen example](https://github.com/deltarobotone/one_system_library/wiki/Screen-example)|
 |                             |angles                           |[Screen example](https://github.com/deltarobotone/one_system_library/wiki/Screen-example)|
 |                             |position                         |[Screen example](https://github.com/deltarobotone/one_system_library/wiki/Screen-example)|
-|**ServoSetup**               |start                            |TODO                 |
+|**ServoSetup**               |start                            |ToDo|
 
 ## Data-Classes
 
