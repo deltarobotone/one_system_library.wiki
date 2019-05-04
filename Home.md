@@ -113,7 +113,7 @@ If you want to learn something about the workingspace of the robot you can use t
 
 ## Constants
 
-| **Namespace**               | **Constant**                    | **API Class**        |
+| **Namespace**               | **Constant**                    | **API-Class**        |
 | --------------------------- | ------------------------------- | -------------------- |
 |**DeltaRobot**               |home                             |Move                  |
 |**Colour**                   |red                              |Light                 |
