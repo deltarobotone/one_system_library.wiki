@@ -2,13 +2,15 @@
 
 ## API-Class
 
-| **Class**                   | **Object/Function**             | **Example**          |
+| **Class**                   | **Function**                    | **Example**          |
 | --------------------------- | ------------------------------- | -------------------- |
 | **DeltaRobotOne**           |DeltaRobotOne                    |[Hello World](https://github.com/deltarobotone/one_system_library/wiki/Hello-World)|
 |                             |setup                            |[Hello World](https://github.com/deltarobotone/one_system_library/wiki/Hello-World)|
 |                             |setID                            |ToDo|
 |                             |getID                            |ToDo|
-|                             |functions                        |[Functions example](https://github.com/deltarobotone/one_system_library/wiki/Functions-example)|
+| **Class**                   | **Oject**                       | **Example**          |
+| --------------------------- | ------------------------------- | -------------------- |
+| **DeltaRobotOne**           |functions                        |[Functions example](https://github.com/deltarobotone/one_system_library/wiki/Functions-example)|
 |                             |move                             |[Move basic example](https://github.com/deltarobotone/one_system_library/wiki/Move-basic-example)<br>[Speed control example](https://github.com/deltarobotone/one_system_library/wiki/Speed-control-example)<br>[Kinematics example](https://github.com/deltarobotone/one_system_library/wiki/Kinematics-example)|
 |                             |light                            |[Light basic example](https://github.com/deltarobotone/one_system_library/wiki/Light-basic-example)<br>[Light blink example](https://github.com/deltarobotone/one_system_library/wiki/Light-blink-example)<br>[Light fade example](https://github.com/deltarobotone/one_system_library/wiki/Light-fade-example)|
 |                             |display                          |[Display example](https://github.com/deltarobotone/one_system_library/wiki/Display-example)|
