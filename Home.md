@@ -1,5 +1,22 @@
 # Welcome to the one arduino library wiki!
 
+## API-Class
+
+| **Class**                   | **Object**                      | **Example**          |
+| --------------------------- | ------------------------------- |:--------------------:|
+|                             |                                 |--> API-Functions     |
+|                             |                                 |--> API-Functions     |
+|                             |                                 |--> API-Functions     |
+|                             |                                 |--> API-Functions     |
+|                             |                                 |--> API-Functions     |
+|                             |                                 |--> API-Functions     |
+|                             |                                 |--> API-Functions     |
+|                             |                                 |--> API-Functions     |
+
+
+
+## API-Functions
+
 | **Class**                   | **Function**                    | **Example**          |
 | --------------------------- | ------------------------------- |:--------------------:|
 | **Button**                  |push                             |[Button example](https://github.com/deltarobotone/one_system_library/wiki/Button-example)|
@@ -66,8 +83,11 @@
 |                             |position                         |[Screen example](https://github.com/deltarobotone/one_system_library/wiki/Screen-example)|
 |**ServoSetup**               |start                            |TODO                 |
 
+## Constants
+
 | **Namespace**               | **Constant**                    | **Example**          |
 | --------------------------- | ------------------------------- |:--------------------:|
+|**DeltaRobot**               |home                             |                      |
 |**Colour**                   |red                              |                      |
 |                             |green                            |                      |
 |                             |blue                             |                      |
@@ -79,15 +99,31 @@
 |                             |min                              |                      |
 |                             |half                             |                      |
 |                             |max                              |                      |
-|Speed                        |slow                                 |                      |
-|                             |                                 |                      |
-|                             |                                 |                      |
-|                             |                                 |                      |
-|                             |                                 |                      |
-|                             |                                 |                      |
-|                             |                                 |                      |
-|                             |                                 |                      |
-|                             |                                 |                      |
+|**Speed**                    |slow                             |                      |
+|                             |half                             |                      |
+|                             |fast                             |                      |
+|                             |full                             |                      |
+|**Signs**                    |arrowLeft                        |                      |
+|                             |arrowRight                       |                      |
+|                             |full                             |                      |
+|**Pins**                     |servoA                           |-                     |
+|                             |servoB                           |-                     |
+|                             |servoC                           |-                     |
+|                             |mainPower                        |-                     |
+|                             |bluetoothPower                   |-                     |
+|                             |externalMotor                    |-                     |
+|                             |gripper                          |-                     |
+|                             |ledR                             |-                     |
+|                             |ledG                             |-                     |
+|                             |ledB                             |-                     |
+|                             |ledI                             |-                     |
+|                             |buttonTop                        |-                     |
+|                             |buttonCenter                     |-                     |
+|                             |buttonEncoder                    |-                     |
+|                             |encoderA                         |-                     |
+|                             |encoderB                         |-                     |
+
+
 
 
 
