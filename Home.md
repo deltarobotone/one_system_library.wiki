@@ -101,6 +101,7 @@ If you want to learn something about the workingspace of the robot you can use t
 |                             |position                         |[Screen example](https://github.com/deltarobotone/one_system_library/wiki/Screen-example)|
 |**ServoSetup**               |start                            |ToDo|
 |**LiveMode**                 |start                            |ToDo|
+| ------------------------------- | ------------------------------- | ------------------------------- |
 
 ## Data-Classes
 
@@ -109,6 +110,7 @@ If you want to learn something about the workingspace of the robot you can use t
 |**Pos**                      |x                                |Move                  |
 |                             |y                                |Move                  |
 |                             |z                                |Move                  |
+| ------------------------------- | ------------------------------- | ------------------------------- |
 
 ## Constants
 
@@ -133,6 +135,7 @@ If you want to learn something about the workingspace of the robot you can use t
 |**Signs**                    |arrowLeft                        |Display               |
 |                             |arrowRight                       |Display               |
 |                             |full                             |Display               |
+| ------------------------------- | ------------------------------- | ------------------------------- |
 
 | **Namespace**               | **Constant**                    | **Value**            |
 | --------------------------- | ------------------------------- |:--------------------:|
@@ -152,3 +155,4 @@ If you want to learn something about the workingspace of the robot you can use t
 |                             |buttonEncoder                    |16                    |
 |                             |encoderA                         |3                     |
 |                             |encoderB                         |2                     |
+| ------------------------------- | ------------------------------- | ------------------------------- |
