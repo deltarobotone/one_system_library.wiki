@@ -30,11 +30,11 @@
 | **Button**                  |push                             |[Button example](https://github.com/deltarobotone/one_system_library/wiki/Button-example)|
 |                             |release                          |[Button example](https://github.com/deltarobotone/one_system_library/wiki/Button-example)|
 |                             |clicked                          |[Button example](https://github.com/deltarobotone/one_system_library/wiki/Button-example)|
-|** Display**                 |printLine1                       |[Display example](https://github.com/deltarobotone/one_system_library/wiki/Display-example)|
+|**Display**                 |printLine1                       |[Display example](https://github.com/deltarobotone/one_system_library/wiki/Display-example)|
 |                             |printLine2                       |[Display example](https://github.com/deltarobotone/one_system_library/wiki/Display-example)|
 |                             |printText                        |[Display example](https://github.com/deltarobotone/one_system_library/wiki/Display-example)|
 |                             |printSign                        |TODO                 |
-|** Encoder**                 |setup                            |TODO                 |
+|**Encoder**                  |setup                            |TODO                 |
 |                             |getValue                         |[Encoder example](https://github.com/deltarobotone/one_system_library/wiki/Encoder-example)|
 |                             |setValue                         |TODO                 |
 |                             |setLimitMin                      |[Encoder example](https://github.com/deltarobotone/one_system_library/wiki/Encoder-example)|
@@ -42,13 +42,13 @@
 |                             |getLimitMin                      |TODO                 |
 |                             |getLimitMax                      |TODO                 |
 |                             |reset                            |[Encoder example](https://github.com/deltarobotone/one_system_library/wiki/Encoder-example)|
-|** ExternalMotor**           |start                            |[External motor example](https://github.com/deltarobotone/one_system_library/wiki/External-motor-example)|
+|**ExternalMotor**            |start                            |[External motor example](https://github.com/deltarobotone/one_system_library/wiki/External-motor-example)|
 |                             |stop                             |[External motor example](https://github.com/deltarobotone/one_system_library/wiki/External-motor-example)|
 |                             |getSpeed                         |TODO                 |
 |                             |setSpeed                         |[External motor example](https://github.com/deltarobotone/one_system_library/wiki/External-motor-example)|
 |                             |getStatus                        |TODO                 |
 |                             |control                          |TODO                 |
-|** Functions**               |waitFor                          |[Functions example](https://github.com/deltarobotone/one_system_library/wiki/Functions-example)|
+|**Functions**                |waitFor                          |[Functions example](https://github.com/deltarobotone/one_system_library/wiki/Functions-example)|
 |                             |pulse                            |[Encoder example](https://github.com/deltarobotone/one_system_library/wiki/Encoder-example)|
 |Gripper                      |open                             |[Gripper example](https://github.com/deltarobotone/one_system_library/wiki/Gripper-example)|
 |                             |close                            |[Gripper example](https://github.com/deltarobotone/one_system_library/wiki/Gripper-example)|
@@ -90,6 +90,14 @@
 |                             |angles                           |[Screen example](https://github.com/deltarobotone/one_system_library/wiki/Screen-example)|
 |                             |position                         |[Screen example](https://github.com/deltarobotone/one_system_library/wiki/Screen-example)|
 |**ServoSetup**               |start                            |TODO                 |
+
+## Data-Classes
+
+| **Class**                   | **Data**                        | **API Class**        |
+| --------------------------- | ------------------------------- |:--------------------:|
+|**Pos**                      |x                                |Move                  |
+|                             |y                                |Move                  |
+|                             |z                                |Move                  |
 
 ## Constants
 
