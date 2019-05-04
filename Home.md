@@ -2,17 +2,25 @@
 
 ## API-Class
 
-| **Class**                   | **Object**                      | **Example**          |
+| **Class**                   | **Object/Function**             | **Example**          |
 | --------------------------- | ------------------------------- |:--------------------:|
-|                             |                                 |--> API-Functions     |
-|                             |                                 |--> API-Functions     |
-|                             |                                 |--> API-Functions     |
-|                             |                                 |--> API-Functions     |
-|                             |                                 |--> API-Functions     |
-|                             |                                 |--> API-Functions     |
-|                             |                                 |--> API-Functions     |
-|                             |                                 |--> API-Functions     |
-
+| **DeltaRobotOne**           |DeltaRobotOne                    |[Hello World](https://github.com/deltarobotone/one_system_library/wiki/Hello-World)|
+|                             |setup                            |[Hello World](https://github.com/deltarobotone/one_system_library/wiki/Hello-World)|
+|                             |setID                            |TODO                  |
+|                             |getID                            |TODO                  |
+|                             |functions                        |[Functions example](https://github.com/deltarobotone/one_system_library/wiki/Functions-example)|
+|                             |move                             |[Move basic example](https://github.com/deltarobotone/one_system_library/wiki/Move-basic-example)<br>[Speed control example](https://github.com/deltarobotone/one_system_library/wiki/Speed-control-example)<br>[Kinematics example](https://github.com/deltarobotone/one_system_library/wiki/Kinematics-example)|
+|                             |light                            |[Light basic example](https://github.com/deltarobotone/one_system_library/wiki/Light-basic-example)[Light blink example](https://github.com/deltarobotone/one_system_library/wiki/Light-blink-example)[Light fade example](https://github.com/deltarobotone/one_system_library/wiki/Light-fade-example)|
+|                             |display                          |[Display example](https://github.com/deltarobotone/one_system_library/wiki/Display-example)|
+|                             |button                           |[Button example](https://github.com/deltarobotone/one_system_library/wiki/Button-example)|
+|                             |encoder                          |[Encoder example](https://github.com/deltarobotone/one_system_library/wiki/Encoder-example)|
+|                             |power                            |[Hello World](https://github.com/deltarobotone/one_system_library/wiki/Hello-World)<br>[Remote example](https://github.com/deltarobotone/one_system_library/wiki/Remote-example)|
+|                             |gripper                          |[Gripper example](https://github.com/deltarobotone/one_system_library/wiki/Gripper-example)|
+|                             |remote                           |[Remote example](https://github.com/deltarobotone/one_system_library/wiki/Remote-example)|
+|                             |screen                           |[Screen example](https://github.com/deltarobotone/one_system_library/wiki/Screen-example)|
+|                             |menu                             |[Menu example](https://github.com/deltarobotone/one_system_library/wiki/Menu-example)|
+|                             |livemode                         |TODO                  |
+|                             |servosetup                       |TODO                  |
 
 
 ## API-Functions
@@ -63,7 +71,7 @@
 |                             |start                            |[Menu example](https://github.com/deltarobotone/one_system_library/wiki/Menu-example)|
 |**Move**                     |setup                            |TODO                 |
 |                             |setupPosition                    |TODO                 |
-|                             |ptp                              |[Move basic example](https://github.com/deltarobotone/one_system_library/wiki/Move-basic-example)|
+|                             |ptp                              |[Move basic example](https://github.com/deltarobotone/one_system_library/wiki/Move-basic-example)<br>[Speed control example](https://github.com/deltarobotone/one_system_library/wiki/Speed-control-example)|
 |                             |getPosition                      |TODO                 |
 |                             |getAngles                        |TODO                 |
 |                             |setKinematics                    |[Kinematics example](https://github.com/deltarobotone/one_system_library/wiki/Kinematics-example)|
