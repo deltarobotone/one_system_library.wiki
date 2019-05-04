@@ -19,7 +19,7 @@
 |                             |reset                            |[Encoder example](https://github.com/deltarobotone/one_system_library/wiki/Encoder-example)|
 |ExternalMotor                |start                            |[Externalmotor example](https://github.com/deltarobotone/one_system_library/wiki/External-motor-example)|
 |                             |stop                             |[Externalmotor example](https://github.com/deltarobotone/one_system_library/wiki/External-motor-example)|
-|                             |getSpeed                         |coming soon          |
+|                             |getSpeed                         |TODO                 |
 |                             |setSpeed                         |[Externalmotor example](https://github.com/deltarobotone/one_system_library/wiki/External-motor-example)|
 |                             |getStatus                        |TODO                 |
 |                             |control                          |TODO                 |
@@ -45,7 +45,7 @@
 |Menu                         |setItem                          |[Menu example](https://github.com/deltarobotone/one_system_library/wiki/Menu-example)|
 |                             |start                            |[Menu example](https://github.com/deltarobotone/one_system_library/wiki/Menu-example)|
 |Move                         |setup                            |TODO                 |
-|                             |setupPosition                    |coming soon          |
+|                             |setupPosition                    |TODO                 |
 |                             |ptp                              |[Move basic example](https://github.com/deltarobotone/one_system_library/wiki/Move-basic-example)|
 |                             |getPosition                      |TODO                 |
 |                             |getAngles                        |TODO                 |
