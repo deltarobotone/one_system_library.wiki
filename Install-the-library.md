@@ -25,7 +25,7 @@ The second option ist to geet the library manually from the Github homepage.
 
 ### Step 1: Get the One system library
 
-Visit [https://github.com/deltarobotone/one_system_library](https://github.com/deltarobotone/one_system_library)
+Visit [https://github.com/deltarobotone/one_system_library](https://github.com/deltarobotone/one_system_library) and download the ZIP file from this open source repository.
 
 [<img src="https://github.com/deltarobotone/image_database/blob/master/screenshots/screenshots%20(2).png" width="300">](https://raw.githubusercontent.com/deltarobotone/image_database/master/screenshots/screenshots%20(2).png)
 
@@ -35,7 +35,7 @@ Visit [https://github.com/deltarobotone/one_system_library](https://github.com/d
 
 [<img src="https://github.com/deltarobotone/image_database/blob/master/screenshots/screenshots%20(3).png" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/screenshots/screenshots%20(3).png)
 
-Navigate to your download folder -> select one_system_library.zip -> open file
+***Navigate to your download folder -> select one_system_library.zip -> open file***
 
 [<img src="https://github.com/deltarobotone/image_database/blob/master/screenshots/screenshots%20(4).png" width="500">](https://raw.githubusercontent.com/deltarobotone/image_database/master/screenshots/screenshots%20(4).png)
 
