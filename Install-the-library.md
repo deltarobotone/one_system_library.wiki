@@ -70,8 +70,8 @@ The basic version of this robot use the Arduin/Genuino UNO.
 
 [<img src="https://github.com/deltarobotone/image_database/blob/master/drawings/drawings%20(18).PNG" width="150">](https://raw.githubusercontent.com/deltarobotone/image_database/master/drawings/drawings%20(18).PNG)
 
->**Attention: If the switch is in "Ctrl" position it is not possible to load any sketch to the system.
-"Ctrl" position has to be set for external communication with other system not for uploading sketches!**
+>**Attention: If the switch is in "Ctrl" position it is not possible to load any sketch to the system!
+"Ctrl" position has to be set for external communication with other system**
 
 ***Choose the port of the pc to arduino connection***
 
