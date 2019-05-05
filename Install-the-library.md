@@ -1,6 +1,4 @@
-This is a step by step introduction how to install the library at your arduino development environment (IDE).
-
-We recommend the arduino IDE to use the One system library. This popular development environment supports you to build your own application for Delta-Robot One. An option is to use microsoft visual studio with the additional package visual micro.
+This is a step by step introduction how to install the library at your arduino development environment. We recommend the arduino IDE to use the One system library. This popular development environment supports you to build your own application for Delta-Robot One. An option is to use microsoft visual studio with the additional package visual micro.
 
 ## Install arduino IDE
 
