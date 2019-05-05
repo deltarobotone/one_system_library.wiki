@@ -51,7 +51,7 @@ We recomend the full system demo as the fist project for your robot. With this e
 
 >**Attention:**<br>Please use the Powerplug of the circuit board!<br>Don't use the Powerplug of arduino board!
 
--> Connect the one circuit board to the power supply (5V/4A)
+-> Connect the one circuit board to the power supply (5V/4A)<br>
 -> Connect the arduino to your pc system using the USB connector
 
 [<img src="https://github.com/deltarobotone/image_database/blob/master/servo_assembly/servo_assembly%20(5).PNG" width="500">](https://raw.githubusercontent.com/deltarobotone/image_database/master/servo_assembly/servo_assembly%20(5).PNG)
