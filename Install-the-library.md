@@ -58,7 +58,7 @@ We recomend the full system demo as the fist project for your robot. With this e
 
 ## Do some required settings
 
-The basic version of this robot use the Arduin/Genuino UNO.
+The basic version of this robot use the Arduin/Genuino UNO board.
 
 ***Arduino IDE -> Tools -> Board -> Arduino/Genuino UNO***
 
@@ -73,7 +73,9 @@ The basic version of this robot use the Arduin/Genuino UNO.
 
 ***Choose the port of the pc to arduino connection***
 
-ToDo
+***Arduino IDE -> Tools -> Port -> Portnumber Arduino/Genuino UNO***
+
+[<img src="https://github.com/deltarobotone/image_database/blob/master/screenshots/screenshots%20(10).png" width="300">](https://raw.githubusercontent.com/deltarobotone/image_database/master/screenshots/screenshots%20(10).png)
 
 ## Upload the expample
 
