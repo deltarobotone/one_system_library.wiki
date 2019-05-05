@@ -1,6 +1,6 @@
 # Welcome to the one arduino library wiki!
 
-There is a short introduction to install this library using the official arduino IDE.
+How to install the library? Follow this link for a short introduction using the official arduino IDE:
 
 [**>>>install the library<<<**](https://github.com/deltarobotone/one_system_library/wiki/Install-the-library)
 
