@@ -27,15 +27,64 @@ The second option ist to geet the library manually from the Github homepage.
 
 Visit [(https://github.com/deltarobotone/one_system_library)](https://github.com/deltarobotone/one_system_library)
 
+[<img src="https://github.com/deltarobotone/image_database/blob/master/screenshots/screenshots%20(1).png" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/screenshots/screenshots%20(1).png)
+
+[<img src="https://github.com/deltarobotone/image_database/blob/master/screenshots/screenshots%20(2).png" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/screenshots/screenshots%20(2).png)
+
 ### Step 2: Install the One system library
 
-Arduino IDE -> Sketch -> Include Library -> Add .ZIP Library...
+Arduino IDE -> File -> Sketch -> Include Library -> Add .ZIP Library...
+
+[<img src="https://github.com/deltarobotone/image_database/blob/master/screenshots/screenshots%20(3).png" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/screenshots/screenshots%20(3).png)
 
 Navigate to your download folder -> select one_system_library.zip -> open file
 
+[<img src="https://github.com/deltarobotone/image_database/blob/master/screenshots/screenshots%20(4).png" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/screenshots/screenshots%20(4).png)
+
+## Start with the full system demo
+
+We recomend the full system demo as the fist project for your robot. With this example it is possible to find out how the robot works. 
+
+Arduino IDE -> File -> Examples -> OneSystemLibrary -> FullSystemDemo
+
+[<img src="https://github.com/deltarobotone/image_database/blob/master/screenshots/screenshots%20(7).png" width="300">](https://raw.githubusercontent.com/deltarobotone/image_database/master/screenshots/screenshots%20(7).png)
+
+The basic version of this robot use the Arduin/Genuino UNO.
+
+Arduino IDE -> Tools -> Board -> Arduino/Genuino UNO
+
+[<img src="https://github.com/deltarobotone/image_database/blob/master/screenshots/screenshots%20(8).png" width="300">](https://raw.githubusercontent.com/deltarobotone/image_database/master/screenshots/screenshots%20(8).png)
+
+Connect the one circuit board to the power supply (5V/4A).<br>
+**Attention: Please use the Powerplug of the circuit board! Don't use the Powerplug of arduino board!**
+
+Connect the arduino with your pc system using the USB connector
+
+Take the USB MODE switch in the Prog position<br>
+Attention: If the switch is in Ctrl position it is not possible to load any sketch to the system.
+The Ctrl position has to be set for external communication with other system not for uploading sketches!
+
+Choose the port of the pc to arduino connection
+
+ToDo
+
+[<img src="https://github.com/deltarobotone/image_database/blob/master/screenshots/screenshots%20(9).png" width="300">](https://raw.githubusercontent.com/deltarobotone/image_database/master/screenshots/screenshots%20(9).png)
+
+## Explore the examples
 
 
 
 
+## Start a project from scratch
+
+If you have some experience with the library examples maybe you want to write your own software for Delta-Robot One using the library. So you can start your project from scratch with only one step.
+
+Arduino IDE -> File -> Sketch -> Include Library -> Contibuted libraries -> OneSystemLibrary
+
+[<img src="https://github.com/deltarobotone/image_database/blob/master/screenshots/screenshots%20(5).png" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/screenshots/screenshots%20(5).png)
+
+Now the library header is included...
+
+[<img src="https://github.com/deltarobotone/image_database/blob/master/screenshots/screenshots%20(6).png" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/screenshots/screenshots%20(6).png)
 
 
