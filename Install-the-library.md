@@ -13,7 +13,7 @@ Direckt link: [https://www.arduino.cc/en/Main/Software](https://www.arduino.cc/e
 
 Start the arduino IDE...
 
-## Installing of the One system library with library manager
+## Installing of the One system library using arduino library manager
 
 There are two ways to get the system library. We recommend to use the library manager of the arduino IDE. This option is coming soon until the Arduino-Team adds this library to the offical library manager. Requested...
 
