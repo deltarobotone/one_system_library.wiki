@@ -5,11 +5,13 @@ We recommend the arduino IDE to use the One system library. This popular develop
 ## Install arduino IDE
 
 If you don't have the arduino IDE installed on your system you have to do this first.
-Visit the arduino homepage [(https://www.arduino.cc/)](https://www.arduino.cc/) navigate to downloads. 
+Visit the arduino homepage navigate to downloads. 
 
-Download and install the newest version of the IDE on your system. 
+[**>>>https://www.arduino.cc/<<<**](https://www.arduino.cc/)
 
-Direckt link: [https://www.arduino.cc/en/Main/Software](https://www.arduino.cc/en/Main/Software)
+Download and install the newest version of the IDE on your system. Direckt link: 
+
+[**>>>https://www.arduino.cc/en/Main/Software<<<**](https://www.arduino.cc/en/Main/Software)
 
 Start the arduino IDE...
 
@@ -98,16 +100,16 @@ If you have some experience with the library examples maybe you want to write yo
 If you have a great time with Delta-Robot One and you have own ideas, improvements,                                  extensions, applications, etc. you are invited to become a developer at this project!
 The project is open source and available on Github. You can use your account (or create one) to be a part of the community.
 
-[>>deltarobotone<<](https://github.com/deltarobotone)
+[**>>deltarobotone<<**](https://github.com/deltarobotone)
 
 Start new projects, share them and create the world around this robot!
 
-[>>projects<<](https://github.com/deltarobotone/projects)
+[**>>projects<<**](https://github.com/deltarobotone/projects)
 
 The robot communicates in a very simple way. Building applications for this robot on other systems is quite easy with this protocol.
 
-[>>one easy protocol<<](https://github.com/deltarobotone/one_easy_protocol)
+[**>>one easy protocol<<**](https://github.com/deltarobotone/one_easy_protocol)
 
 Share your experience, designs, etc. and follow us on Instagram.
 
-[#deltarobotone](https://www.instagram.com/deltarobotone/)
+[**#deltarobotone**](https://www.instagram.com/deltarobotone/)
