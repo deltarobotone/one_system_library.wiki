@@ -15,11 +15,11 @@ Start the arduino IDE...
 
 ## Installing of the One system library using arduino library manager
 
-There are two ways to get the system library. We recommend to use the library manager of the arduino IDE. This option is coming soon until the Arduino-Team adds this library to the offical library manager. Requested...
+There are two options to get the One system library. We recommend to use the library manager of the arduino IDE. This option is coming soon until the Arduino-Team adds this library to the offical library manager. Requested...
 
 ## Installing of the One system library manually
 
-The second option ist to geet the library manually from the Github homepage.
+The second option is an manual installing process. 
 
 ### Step 1: Get the One system library
 
