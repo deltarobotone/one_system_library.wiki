@@ -64,11 +64,11 @@ The basic version of this robot use the Arduin/Genuino UNO.
 
 [<img src="https://github.com/deltarobotone/image_database/blob/master/screenshots/screenshots%20(8).png" width="600">](https://raw.githubusercontent.com/deltarobotone/image_database/master/screenshots/screenshots%20(8).png)
 
-***Take the USB MODE switch in "Prog" position***
+***Take the USB MODE switch into "Prog" position***
 
 [<img src="https://github.com/deltarobotone/image_database/blob/master/drawings/drawings%20(18).PNG" width="150">](https://raw.githubusercontent.com/deltarobotone/image_database/master/drawings/drawings%20(18).PNG)
 
->**Attention:**<br>If the switch is in "Ctrl" position it is not possible to load any sketch to the system!
+>**Attention:**<br>If the switch is into "Ctrl" position it is not possible to load any sketch to the system!
 <br>"Ctrl" position has to be set for external communication with other system
 
 ***Choose the port of the pc to arduino connection***
