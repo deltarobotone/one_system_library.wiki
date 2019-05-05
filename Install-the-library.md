@@ -6,7 +6,7 @@ This page gives you an introduction to use Delta-Robot One with arduino IDE.
 
 ## Install arduino IDE
 
-If you don't have the arduino IDE installed on your system you habve to do this first.
+If you don't have the arduino IDE installed on your system you have to do this first.
 Visit the arduino homepage [(https://www.arduino.cc/)](https://www.arduino.cc/) navigate to downloads. 
 
 Download and install the newest version of the IDE on your system. 
@@ -29,6 +29,9 @@ Visit [(https://github.com/deltarobotone/one_system_library)](https://github.com
 
 ### Step 2: Install the One system library
 
+Arduino IDE -> Sketch -> Include Library -> Add .ZIP Library...
+
+Navigate to your download folder -> select one_system_library.zip -> open file
 
 
 
