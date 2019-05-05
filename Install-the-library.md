@@ -53,12 +53,17 @@ The basic version of this robot use the Arduin/Genuino UNO.
 
 [<img src="https://github.com/deltarobotone/image_database/blob/master/screenshots/screenshots%20(8).png" width="300">](https://raw.githubusercontent.com/deltarobotone/image_database/master/screenshots/screenshots%20(8).png)
 
-Connect the one circuit board to the power supply (5V/4A).<br>
-**Attention: Please use the Powerplug of the circuit board! Don't use the Powerplug of arduino board!**
+### Attention: Please use the Powerplug of the circuit board! Don't use the Powerplug of arduino board!
 
-***Connect the arduino with your pc system using the USB connector***
+***Connect the one circuit board to the power supply (5V/4A).***<br>
+***Connect the arduino with your pc system using the USB connector.***
 
-Take the USB MODE switch in "Prog" position<br>
+[<img src="https://github.com/deltarobotone/image_database/blob/master/servo_assembly/servo_assembly%20(5).PNG" width="200">](https://raw.githubusercontent.com/deltarobotone/image_database/master/servo_assembly/servo_assembly%20(5).PNG)
+
+***Take the USB MODE switch in "Prog" position<br>***
+
+[<img src="https://github.com/deltarobotone/image_database/blob/master/drawings/drawings%20(18).PNG" width="130">](https://raw.githubusercontent.com/deltarobotone/image_database/master/drawings/drawings%20(18).PNG)
+
 Attention: If the switch is in "Ctrl" position it is not possible to load any sketch to the system.
 "Ctrl" position has to be set for external communication with other system not for uploading sketches!
 
@@ -66,12 +71,13 @@ Attention: If the switch is in "Ctrl" position it is not possible to load any sk
 
 ToDo
 
+***Upload the expample***
+
 [<img src="https://github.com/deltarobotone/image_database/blob/master/screenshots/screenshots%20(9).png" width="300">](https://raw.githubusercontent.com/deltarobotone/image_database/master/screenshots/screenshots%20(9).png)
 
 ## Explore the examples
 
-
-
+ToD
 
 ## Start a project from scratch
 
