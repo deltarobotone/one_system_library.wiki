@@ -33,11 +33,11 @@ Visit [https://github.com/deltarobotone/one_system_library](https://github.com/d
 
 ***Arduino IDE -> File -> Sketch -> Include Library -> Add .ZIP Library...***
 
-[<img src="https://github.com/deltarobotone/image_database/blob/master/screenshots/screenshots%20(3).png" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/screenshots/screenshots%20(3).png)
+[<img src="https://github.com/deltarobotone/image_database/blob/master/screenshots/screenshots%20(3).png" width="600">](https://raw.githubusercontent.com/deltarobotone/image_database/master/screenshots/screenshots%20(3).png)
 
 ***Navigate to your download folder -> select one_system_library.zip -> open file***
 
-[<img src="https://github.com/deltarobotone/image_database/blob/master/screenshots/screenshots%20(4).png" width="500">](https://raw.githubusercontent.com/deltarobotone/image_database/master/screenshots/screenshots%20(4).png)
+[<img src="https://github.com/deltarobotone/image_database/blob/master/screenshots/screenshots%20(4).png" width="600">](https://raw.githubusercontent.com/deltarobotone/image_database/master/screenshots/screenshots%20(4).png)
 
 ## Start with the full system demo
 
@@ -45,22 +45,22 @@ We recomend the full system demo as the fist project for your robot. With this e
 
 ***Arduino IDE -> File -> Examples -> OneSystemLibrary -> FullSystemDemo***
 
-[<img src="https://github.com/deltarobotone/image_database/blob/master/screenshots/screenshots%20(7).png" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/screenshots/screenshots%20(7).png)
+[<img src="https://github.com/deltarobotone/image_database/blob/master/screenshots/screenshots%20(7).png" width="600">](https://raw.githubusercontent.com/deltarobotone/image_database/master/screenshots/screenshots%20(7).png)
 
 The basic version of this robot use the Arduin/Genuino UNO.
 
 ***Arduino IDE -> Tools -> Board -> Arduino/Genuino UNO***
 
-[<img src="https://github.com/deltarobotone/image_database/blob/master/screenshots/screenshots%20(8).png" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/screenshots/screenshots%20(8).png)
+[<img src="https://github.com/deltarobotone/image_database/blob/master/screenshots/screenshots%20(8).png" width="600">](https://raw.githubusercontent.com/deltarobotone/image_database/master/screenshots/screenshots%20(8).png)
 
 ### Attention: Please use the Powerplug of the circuit board! Don't use the Powerplug of arduino board!
 
-***Connect the one circuit board to the power supply (5V/4A).***<br>
-***Connect the arduino with your pc system using the USB connector.***
+1. Connect the one circuit board to the power supply (5V/4A)
+2. Connect the arduino with your pc system using the USB connector
 
-[<img src="https://github.com/deltarobotone/image_database/blob/master/servo_assembly/servo_assembly%20(5).PNG" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/servo_assembly/servo_assembly%20(5).PNG)
+[<img src="https://github.com/deltarobotone/image_database/blob/master/servo_assembly/servo_assembly%20(5).PNG" width="500">](https://raw.githubusercontent.com/deltarobotone/image_database/master/servo_assembly/servo_assembly%20(5).PNG)
 
-***Take the USB MODE switch in "Prog" position<br>***
+3. Take the USB MODE switch in "Prog" position<br>
 
 [<img src="https://github.com/deltarobotone/image_database/blob/master/drawings/drawings%20(18).PNG" width="150">](https://raw.githubusercontent.com/deltarobotone/image_database/master/drawings/drawings%20(18).PNG)
 
