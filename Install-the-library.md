@@ -54,7 +54,7 @@ The basic version of this robot use the Arduin/Genuino UNO.
 ### Attention: Please use the Powerplug of the circuit board! Don't use the Powerplug of arduino board!
 
 1. Connect the one circuit board to the power supply (5V/4A)
-2. Connect the arduino with your pc system using the USB connector
+2. Connect the arduino to your pc system using the USB connector
 
 [<img src="https://github.com/deltarobotone/image_database/blob/master/servo_assembly/servo_assembly%20(5).PNG" width="500">](https://raw.githubusercontent.com/deltarobotone/image_database/master/servo_assembly/servo_assembly%20(5).PNG)
 
