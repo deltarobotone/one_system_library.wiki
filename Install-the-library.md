@@ -73,9 +73,9 @@ The basic version of this robot use the Arduin/Genuino UNO board.
 
 ***Choose the port of the pc to arduino connection***
 
-***Arduino IDE -> Tools -> Port -> Portnumber Arduino/Genuino UNO***
+***Arduino IDE -> Tools -> Port -> COM <Number> Arduino/Genuino UNO***
 
-[<img src="https://github.com/deltarobotone/image_database/blob/master/screenshots/screenshots%20(10).png" width="300">](https://raw.githubusercontent.com/deltarobotone/image_database/master/screenshots/screenshots%20(10).png)
+[<img src="https://github.com/deltarobotone/image_database/blob/master/screenshots/screenshots%20(10).png" width="500">](https://raw.githubusercontent.com/deltarobotone/image_database/master/screenshots/screenshots%20(10).png)
 
 ## Upload the expample
 
