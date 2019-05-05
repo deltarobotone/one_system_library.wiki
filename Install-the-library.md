@@ -37,13 +37,15 @@ Visit [https://github.com/deltarobotone/one_system_library](https://github.com/d
 
 [<img src="https://github.com/deltarobotone/image_database/blob/master/screenshots/screenshots%20(4).png" width="600">](https://raw.githubusercontent.com/deltarobotone/image_database/master/screenshots/screenshots%20(4).png)
 
-## Start with the full system demo
+## Choose the full system demo
 
 We recomend the full system demo as the fist project for your robot. With this example it is possible to find out how the robot works. 
 
 ***Arduino IDE -> File -> Examples -> OneSystemLibrary -> FullSystemDemo***
 
 [<img src="https://github.com/deltarobotone/image_database/blob/master/screenshots/screenshots%20(7).png" width="600">](https://raw.githubusercontent.com/deltarobotone/image_database/master/screenshots/screenshots%20(7).png)
+
+## Do some required settings
 
 The basic version of this robot use the Arduin/Genuino UNO.
 
