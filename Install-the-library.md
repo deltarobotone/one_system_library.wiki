@@ -58,9 +58,9 @@ Connect the one circuit board to the power supply (5V/4A).<br>
 
 ***Connect the arduino with your pc system using the USB connector***
 
-Take the USB MODE switch in the Prog position<br>
-Attention: If the switch is in Ctrl position it is not possible to load any sketch to the system.
-The Ctrl position has to be set for external communication with other system not for uploading sketches!
+Take the USB MODE switch in "Prog" position<br>
+Attention: If the switch is in "Ctrl" position it is not possible to load any sketch to the system.
+"Ctrl" position has to be set for external communication with other system not for uploading sketches!
 
 ***Choose the port of the pc to arduino connection***
 
