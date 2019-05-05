@@ -45,13 +45,7 @@ We recomend the full system demo as the fist project for your robot. With this e
 
 [<img src="https://github.com/deltarobotone/image_database/blob/master/screenshots/screenshots%20(7).png" width="600">](https://raw.githubusercontent.com/deltarobotone/image_database/master/screenshots/screenshots%20(7).png)
 
-## Do some required settings
-
-The basic version of this robot use the Arduin/Genuino UNO.
-
-***Arduino IDE -> Tools -> Board -> Arduino/Genuino UNO***
-
-[<img src="https://github.com/deltarobotone/image_database/blob/master/screenshots/screenshots%20(8).png" width="600">](https://raw.githubusercontent.com/deltarobotone/image_database/master/screenshots/screenshots%20(8).png)
+## Connect the circuit board
 
 >**Attention: Please use the Powerplug of the circuit board! Don't use the Powerplug of arduino board!**
 
@@ -60,7 +54,15 @@ The basic version of this robot use the Arduin/Genuino UNO.
 
 [<img src="https://github.com/deltarobotone/image_database/blob/master/servo_assembly/servo_assembly%20(5).PNG" width="500">](https://raw.githubusercontent.com/deltarobotone/image_database/master/servo_assembly/servo_assembly%20(5).PNG)
 
-3. Take the USB MODE switch in "Prog" position<br>
+## Do some required settings
+
+The basic version of this robot use the Arduin/Genuino UNO.
+
+***Arduino IDE -> Tools -> Board -> Arduino/Genuino UNO***
+
+[<img src="https://github.com/deltarobotone/image_database/blob/master/screenshots/screenshots%20(8).png" width="600">](https://raw.githubusercontent.com/deltarobotone/image_database/master/screenshots/screenshots%20(8).png)
+
+***Take the USB MODE switch in "Prog" position***
 
 [<img src="https://github.com/deltarobotone/image_database/blob/master/drawings/drawings%20(18).PNG" width="150">](https://raw.githubusercontent.com/deltarobotone/image_database/master/drawings/drawings%20(18).PNG)
 
@@ -71,7 +73,7 @@ The basic version of this robot use the Arduin/Genuino UNO.
 
 ToDo
 
-***Upload the expample***
+## Upload the expample
 
 [<img src="https://github.com/deltarobotone/image_database/blob/master/screenshots/screenshots%20(9).png" width="300">](https://raw.githubusercontent.com/deltarobotone/image_database/master/screenshots/screenshots%20(9).png)
 
