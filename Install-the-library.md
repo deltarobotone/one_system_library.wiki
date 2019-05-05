@@ -2,8 +2,6 @@ This is a step by step introduction how to install the library at your arduino d
 
 We recommend the arduino IDE to use the One system library. This popular development environment supports you to build your own application for Delta-Robot One. An option is to use microsoft visual studio with the additional package visual micro.
 
-This page gives you an introduction to use Delta-Robot One with arduino IDE.
-
 ## Install arduino IDE
 
 If you don't have the arduino IDE installed on your system you have to do this first.
