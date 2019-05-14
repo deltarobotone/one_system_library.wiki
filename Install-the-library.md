@@ -29,7 +29,7 @@ There are two options to get the One system library. We recommend to use the lib
 
 [<img src="https://github.com/deltarobotone/image_database/blob/master/screenshots/screenshots%20(13).png" width="700">](https://raw.githubusercontent.com/deltarobotone/image_database/master/screenshots/screenshots%20(13).png)
 
->**If you choose this fast and easy way to install the library skip the manual option and move on with the full system demo below...**
+**If you choose this fast and easy way to install the library skip the manual option and move on with the full system demo below...**
 
 ## Installing of the One system library manually
 
