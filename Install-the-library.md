@@ -17,7 +17,7 @@ Start the arduino IDE...
 
 There are two options to get the One system library. We recommend to use the library manager of the arduino IDE.
 
-***Arduino IDE -> Tools -> Manage Libraries***
+***Arduino IDE -> Tools -> Manage Libraries...***
 
 [<img src="https://github.com/deltarobotone/image_database/blob/master/screenshots/screenshots%20(11).png" width="400">](https://raw.githubusercontent.com/deltarobotone/image_database/master/screenshots/screenshots%20(11).png)
 
@@ -25,9 +25,11 @@ There are two options to get the One system library. We recommend to use the lib
 
 [<img src="https://github.com/deltarobotone/image_database/blob/master/screenshots/screenshots%20(12).png" width="700">](https://raw.githubusercontent.com/deltarobotone/image_database/master/screenshots/screenshots%20(12).png)
 
-***The Library is now installed! Skip the manual option and move on with the full system demo***
+***The Library is now installed!***
 
 [<img src="https://github.com/deltarobotone/image_database/blob/master/screenshots/screenshots%20(13).png" width="700">](https://raw.githubusercontent.com/deltarobotone/image_database/master/screenshots/screenshots%20(13).png)
+
+>**If you choose this fast and easy way to install the library skip the manual option and move on with the full system demo below...**
 
 ## Installing of the One system library manually
 
