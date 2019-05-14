@@ -23,11 +23,11 @@ There are two options to get the One system library. We recommend to use the lib
 
 ***Search for "OneSystemLibrary" and take the install button***
 
-[<img src="https://github.com/deltarobotone/image_database/blob/master/screenshots/screenshots%20(12).png" width="600">](https://raw.githubusercontent.com/deltarobotone/image_database/master/screenshots/screenshots%20(12).png)
+[<img src="https://github.com/deltarobotone/image_database/blob/master/screenshots/screenshots%20(12).png" width="700">](https://raw.githubusercontent.com/deltarobotone/image_database/master/screenshots/screenshots%20(12).png)
 
 ***The Library is now installed! Skip the manual option and move on with the full system demo***
 
-[<img src="https://github.com/deltarobotone/image_database/blob/master/screenshots/screenshots%20(13).png" width="600">](https://raw.githubusercontent.com/deltarobotone/image_database/master/screenshots/screenshots%20(13).png)
+[<img src="https://github.com/deltarobotone/image_database/blob/master/screenshots/screenshots%20(13).png" width="700">](https://raw.githubusercontent.com/deltarobotone/image_database/master/screenshots/screenshots%20(13).png)
 
 ## Installing of the One system library manually
 
